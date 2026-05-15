@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lana Del Rey - Hero Page</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, sans-serif;
+            background: linear-gradient(180deg,#120909 0%,#2b0000 100%);
+            color:white;
+            height:100vh;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            overflow:hidden;
+        }
+
+       
+        body::before{
+            content:'';
+            position:absolute;
+            width:600px;
+            height:600px;
+            background:radial-gradient(circle,rgba(139,0,0,0.35),transparent 70%);
+            top:50%;
+            left:50%;
+            transform:translate(-50%,-50%);
+            z-index:0;
+        }
+
+        .hero{
+            position:relative;
+            text-align:center;
+            max-width:750px;
+            padding:40px 20px;
+            z-index:1;
+        }
+
+        .tag{
+            font-size:12px;
+            letter-spacing:4px;
+            color:#8b0000;
+            text-transform:uppercase;
+            margin-bottom:16px;
+        }
+
+        h1{
+            font-size:clamp(38px,6vw,74px);
+            font-family:Georgia, serif;
+            line-height:1.1;
+            margin-bottom:20px;
+            text-shadow:0 0 30px rgba(139,0,0,0.5);
+        }
+
+        h1 span{
+            color:#8b0000;
+        }
+
+        p{
+            font-size:16px;
+            color:#bbb;
+            line-height:1.7;
+            margin-bottom:35px;
+        }
+
+        .buttons{
+            display:flex;
+            justify-content:center;
+            gap:15px;
+            flex-wrap:wrap;
+        }
+
+        .btn-primary{
+            padding:14px 32px;
+            background:#8b0000;
+            border:none;
+            color:white;
+            font-weight:bold;
+            border-radius:8px;
+            cursor:pointer;
+            transition:0.3s;
+            box-shadow:0 0 20px rgba(139,0,0,0.4);
+        }
+
+        .btn-primary:hover{
+            background:#5c0000;
+            transform:translateY(-2px);
+        }
+
+        .btn-outline{
+            padding:14px 32px;
+            background:transparent;
+            border:2px solid #8b0000;
+            color:#8b0000;
+            border-radius:8px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .btn-outline:hover{
+            background:#8b0000;
+            color:white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hero">
+        <div class="tag">✦ Ultraviolence Era</div>
+
+        <h1>
+            Enter the <span>Melancholic World</span><br>
+            of <span>Lana Del Rey</span>
+        </h1>
+
+        <p>
+            Experience cinematic sadness, vintage glamour,
+            and dreamy melodies inspired by Lana Del Rey.
+        </p>
+
+        <div class="buttons">
+            <button class="btn-primary">▶ Start the Car</button>
+            <button class="btn-outline">Dive In</button>
+        </div>
+    </div>
+
+</body>
+</html>
